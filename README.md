@@ -47,12 +47,7 @@ Full Stack Developer with **1 year and 9 months** of professional experience bui
 
 ---
 
-## 🏆 Highlights
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/awarisahil?style=for-the-badge&logo=github&color=2F81F7" />
-  <img src="https://img.shields.io/github/stars/awarisahil?style=for-the-badge&logo=github&color=2F81F7" />
-</p>
 
 ## 📊 GitHub Stats
 
